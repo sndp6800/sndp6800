@@ -35,6 +35,6 @@ Building out SNOT's school and examination workflows, improving developer handov
 
 ## More from the workspace
 
-[Personal portfolio](https://sandeep-pandey-portfolio.sandeeppandey6800.chatgpt.site/) · [School-management prototype](https://github.com/sndp6800/school-management-system) · [Java & DSA practice](https://github.com/sndp6800/JAVA-DSA) · [Angular learning project](https://github.com/sndp6800/project)
+[Personal portfolio](https://sandeeppandey.vercel.app/) · [School-management prototype](https://github.com/sndp6800/school-management-system) · [Java & DSA practice](https://github.com/sndp6800/JAVA-DSA) · [Angular learning project](https://github.com/sndp6800/project)
 
 Some repositories preserve earlier learning work. Their READMEs describe the implementation and current limitations rather than presenting every project as production software.
